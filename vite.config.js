@@ -38,6 +38,7 @@ export default defineConfig({
         routePlanner: page("insights/replaced-or-tools-deleted-fallbacks/index.html"),
         growthOffice: page("case-studies/growth-office/index.html"),
         routePlanning: page("case-studies/ai-route-planning/index.html"),
+        floorvox: page("case-studies/floorvox/index.html"),
       },
       output: {
         manualChunks(id) {

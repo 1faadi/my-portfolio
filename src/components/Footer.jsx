@@ -4,6 +4,7 @@ const LINKS = [
   { href: "/", label: "Home" },
   { href: "/case-studies/growth-office/", label: "Growth Office case study" },
   { href: "/case-studies/ai-route-planning/", label: "Route planning case study" },
+  { href: "/case-studies/floorvox/", label: "Floorvox case study" },
   { href: "/insights/", label: "Insights" },
   { href: PROFILE.resumePath, label: "Résumé" },
 ];

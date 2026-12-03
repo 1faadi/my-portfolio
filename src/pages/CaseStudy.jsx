@@ -70,7 +70,20 @@ const CaseStudy = ({ slug }) => {
         </a>
       ) : null}
 
-      {project?.image ? (
+      {project?.video ? (
+        <video
+          src={project.video}
+          poster={project.image}
+          aria-label={`${study.title} demo`}
+          autoPlay
+          muted
+          loop
+          playsInline
+          controls
+          preload="metadata"
+          className="glass mt-10 w-full rounded-2xl object-cover"
+        />
+      ) : project?.image ? (
         <img
           src={project.image}
           alt={`${study.title} screenshot`}
@@ -115,6 +128,27 @@ const CaseStudy = ({ slug }) => {
           ))}
         </ol>
       </Section>
+
+      {study.gallery ? (
+        <Section title="In pictures">
+          <div className="grid gap-6">
+            {study.gallery.map(([src, caption]) => (
+              <figure key={src}>
+                <img
+                  src={src}
+                  alt={caption}
+                  width="1600"
+                  height="900"
+                  loading="lazy"
+                  decoding="async"
+                  className="glass w-full rounded-2xl object-cover"
+                />
+                <figcaption className="mt-2 text-sm text-neutral-500">{caption}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </Section>
+      ) : null}
 
       <Section title="Key decisions">
         <div className="space-y-6">

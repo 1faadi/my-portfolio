@@ -287,6 +287,7 @@ export const PROJECTS = [
     year: "Dec 2026",
     image: cover("floorvox"),
     video: "/projects/floorvox-build.mp4",
+    caseStudy: "/case-studies/floorvox/",
     description:
       "Upload a floor plan image or DWG and watch it build itself into a lit 3D house. A hybrid OpenCV tracer, gated by a Roboflow segmentation model, finds walls, doors, windows and rooms; Claude reads the printed room areas to set the real-world scale and spots the drawn furniture. three.js then plays the build as a film — floors, walls course by course, doors swinging, furniture, roof — and switches the lights on at dusk. A Claude lighting agent designs fixtures room by room from a real catalog to lux targets. Exports glTF, DXF and video.",
     technologies: ["Next.js", "three.js", "Claude API", "OpenCV", "Roboflow", "Fabric.js", "Supabase"],
