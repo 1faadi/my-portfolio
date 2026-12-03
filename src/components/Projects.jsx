@@ -57,7 +57,19 @@ const ProjectCard = ({ project, featured }) => {
             } 65% 12%))`,
           }}
         >
-          {project.image ? (
+          {project.video ? (
+            <video
+              src={project.video}
+              poster={project.image}
+              aria-label={`${project.title} — ${project.role} demo`}
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="metadata"
+              className="h-full w-full object-cover"
+            />
+          ) : project.image ? (
             <img
               src={project.image}
               alt={`${project.title} — ${project.role} screenshot`}
